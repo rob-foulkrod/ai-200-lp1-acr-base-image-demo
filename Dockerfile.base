@@ -1,0 +1,2 @@
+ARG RUNTIME_PATCH
+FROM mcr.microsoft.com/dotnet/aspnet:${RUNTIME_PATCH}-noble-amd64
